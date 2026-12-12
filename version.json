@@ -1,0 +1,30 @@
+{
+  "version": "1.2.31",
+  "versionCode": 10231,
+  "apk": "cerca-treno-1.2.31.apk",
+  "notes": [
+    "Biglietti: condividi il PDF o lo screenshot del biglietto con Cerca Treno (da WhatsApp, mail, galleria) e il modulo si compila da solo",
+    "Biglietti: nel biglietto aperto lo stato del treno in tempo reale, con ritardo e binario",
+    "Biglietti: il codice PNR si copia toccandolo",
+    "Biglietti: col biglietto aperto lo schermo va alla massima luminosità, per il controllore",
+    "Biglietti: nei PDF con più passeggeri entrano nomi, posti e codici di tutti",
+    "Biglietti: si leggono PDF fino a 12 pagine, con un avviso se ce ne sono di più",
+    "Biglietti: se hai biglietti salvati l'app si apre direttamente su Biglietti",
+    "Notifiche: toccandole si apre Biglietti, con i pulsanti \"Apri biglietto\" e \"Segui il treno\"",
+    "Notifiche: su Android 16 e successivi lo stato del treno nella barra in alto e nella Now Bar dei Samsung",
+    "Notifiche: visibili anche a telefono bloccato",
+    "Notifiche: scritte più corte, con ritardo, binario e orari in evidenza",
+    "Notifiche: il binario si vede anche col treno già partito ma non ancora arrivato alla tua stazione",
+    "Notifiche: tolto il pulsante \"Termina\", che fermava il viaggio per sempre; un viaggio fermato per sbaglio riparte da solo",
+    "Segui treno: il pulsante \"Segui\" diventa \"Cerca\", e \"Aggiungi ai biglietti\" e \"Aggiorna\" sono più leggibili",
+    "Segui treno: per gli Italo, prima della partenza l'app spiega che i dati arrivano circa 10 minuti prima e riprova da sola ogni minuto",
+    "Cerca e Segui treno: cambiando sezione la ricerca resta per 5 minuti",
+    "Cerca: ricerche con \"Tutte le stazioni\" più complete (es. Milano Centrale e Rogoredo)",
+    "Cerca: treni notturni con lo stesso numero distinti per giorno di partenza",
+    "Cerca: stazioni riconosciute meglio (\"Este\" non è più confusa con \"Trieste\")",
+    "Solo tema chiaro: la scelta del tema non c'è più",
+    "Il tasto Indietro chiude la finestra di condivisione",
+    "Mentre compili un biglietto lo scorrimento laterale tra le sezioni non ti fa perdere i dati"
+  ],
+  "date": "2026-12-12"
+}
