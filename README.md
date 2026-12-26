@@ -26,7 +26,13 @@ Non serve tornare qui: all'apertura l'app avvisa quando c'è una nuova versione,
 ## Novità della versione 1.4.12
 
 - Eliminando un biglietto la notifica del treno sparisce subito
-- Dalla 1.4.11: notifiche più chiare nei cambi, fischio di treno, andata e ritorno nello stesso PDF
+- Cambi più chiari: 15 minuti prima dell'arrivo la notifica passa al treno successivo, con tempo per il cambio, binario, carrozza e posto
+- Nuovo suono: un fischio di treno. Il ritardo suona una volta mentre aspetti il treno e una a bordo
+- Andata e ritorno nello stesso PDF: l'app propone di salvare due biglietti
+- I biglietti non si cancellano più se il treno è in ritardo e ancora in viaggio; si possono tenere fino a 7 giorni
+- Senza rete resta visibile l'ultimo stato del treno
+- Italo cercato anche per Rimini, Riccione, Pesaro, Ancona e Bergamo
+- Se esci dal modulo di un biglietto non salvato l'app chiede conferma
 
 ## Da sapere
 
