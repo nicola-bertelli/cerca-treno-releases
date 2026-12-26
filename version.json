@@ -1,0 +1,11 @@
+{
+  "version": "1.4.12",
+  "versionCode": 10412,
+  "apk": "cerca-treno-1.4.12.apk",
+  "sha256": "849fff2ac72d5d6411b0032721d31a09e968924a06bda51409fcac22a0e39522",
+  "notes": [
+    "Eliminando un biglietto la notifica del treno sparisce subito",
+    "Dalla 1.4.11: notifiche più chiare nei cambi, fischio di treno, andata e ritorno nello stesso PDF"
+  ],
+  "date": "2026-12-26"
+}
