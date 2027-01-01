@@ -1,0 +1,13 @@
+{
+  "version": "1.5.4",
+  "versionCode": 10504,
+  "apk": "cerca-treno-1.5.4.apk",
+  "sha256": "d03be4aa269c86fd996b23c11add8dc54dc874c505f4f9ee5c6d397cc0d927cc",
+  "notes": [
+    "Layout per tablet e menù Impostazioni",
+    "Se un aggiornamento non riesce, ora l'app lo dice invece di riproporlo all'infinito",
+    "Aggiornate le librerie interne (Capacitor 9.2.1)",
+    "APK firmato anche con lo schema v3, in vista di un eventuale cambio della chiave di firma"
+  ],
+  "date": "2027-01-01"
+}
